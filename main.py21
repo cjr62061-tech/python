@@ -1,0 +1,8 @@
+# STATEMENT: Security ko Main Server me jodo
+from security import check_password, login_check, clean_input
+
+@app.post("/api/login")
+async def login(ip: str, password: str):
+    # STATEMENT: Pehle Password check karo, fir Login karne do
+    result = login_check(ip, password, "World@1234")
+    return result
