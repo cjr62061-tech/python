@@ -1,0 +1,13 @@
+# STATEMENT: Ye sab library ek saath install hongi
+fastapi==0.110.0
+uvicorn[standard]==0.29.0
+python-socketio==5.11.0
+python-multipart==0.0.9
+firebase-admin==6.4.0
+python-dotenv==1.0.1
+sqlalchemy==2.0.30
+pydantic==2.7.0
+aiortc==1.8.0
+opencv-python==4.9.0.80
+Pillow==10.3.0
+giphy-client==1.0.0
