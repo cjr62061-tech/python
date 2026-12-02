@@ -1,0 +1,14 @@
+world-chat-with-snap-world-/
+  │
+  ├── index.html          <-- Main Site - Jo sabse pehle khulegi
+  ├── webrtc.html        <-- Video Call wali file alag se
+  ├── game.html           <-- Game wali file alag se
+  ├── canva.html          <-- Canva - Poster, Photo Edit wali
+  ├── whatsapp.html       <-- WhatsApp Invite wali
+  │
+  ├── style.css           <-- Saari site ka Design - Ek hi jagah
+  ├── script.js           <-- Saari site ka Dimaag - Button ka kaam
+  │
+  ├── free-text.html      <-- 👈 YE WALI - Free me faltu text likhne ke liye
+  ├── notes.txt           <-- 👈 YE BHI - Sirf likhne ke liye, bina design ke
+  └── README.md           <-- Site ke baare me likhne ke liye
